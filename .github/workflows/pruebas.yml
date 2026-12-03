@@ -27,3 +27,7 @@ jobs:
 
     - name: ejecutar pruebas con pytest
       run: pytest -v
+
+  # 4. construir la imagen de docker
+
+
